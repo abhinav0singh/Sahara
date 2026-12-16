@@ -6,6 +6,8 @@
 
 **Sahara connects heat-risk detection to actionable rider guidance, safe delivery reassignment, and accountable supervisor follow-up.**
 
+**Built by Abhinav Singh · accessibility-first AWS workflow** · [Portfolio context ↗](https://abhinav-portfolio-drab.vercel.app/#archive)
+
 [**Live application ↗**](https://main.d6hf0wv24qbik.amplifyapp.com) &nbsp;·&nbsp; [**Interactive walkthrough — no login ↗**](https://main.d6hf0wv24qbik.amplifyapp.com/#walkthrough) &nbsp;·&nbsp; [**AWS evidence ↗**](docs/AWS_VERIFICATION_EVIDENCE.md)
 
 [![Backend CI](https://github.com/abhinav0singh/TapSaathi/actions/workflows/backend.yml/badge.svg)](https://github.com/abhinav0singh/TapSaathi/actions/workflows/backend.yml) [![Web CI](https://github.com/abhinav0singh/TapSaathi/actions/workflows/web.yml/badge.svg)](https://github.com/abhinav0singh/TapSaathi/actions/workflows/web.yml) ![AWS Region](https://img.shields.io/badge/AWS-ap--south--1-232F3E?logo=amazonaws)
